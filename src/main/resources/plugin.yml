@@ -1,0 +1,13 @@
+name: BMSMegaWardenTactics
+version: 1.1.0
+main: bms.megatactics.BMSMegaWardenTactics
+api-version: '26.2'
+depend:
+- MythicMobs
+commands:
+  megatactics:
+    description: Mega Warden adaptive-combat administration
+    permission: bms.megatactics.admin
+permissions:
+  bms.megatactics.admin:
+    default: op

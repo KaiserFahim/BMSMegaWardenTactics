@@ -1,0 +1,35 @@
+{
+  "name": "BMSMegaWardenTactics",
+  "repo": "BMSMegaWardenTactics",
+  "version": "1.1.0",
+  "live": true,
+  "artifact": "artifacts/BMSMegaWardenTactics-1.0.0.jar",
+  "sha256": "573ffe003ea600ae340af75371bad6f9d7050dda177bedba548792dc0de073e2",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/megatactics/BMSMegaWardenTactics",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\mega_missed_swipes_20261103\\BMSMegaWardenTactics.java",
+      "sha256": "08d73f2c0fedeff4269bdf501381b3a518bae8d1065a4e948d1d2ebbd64c08cb",
+      "alternatives": []
+    },
+    {
+      "class": "bms/megatactics/LeapPath",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\mega_missed_swipes_20261103\\LeapPath.java",
+      "sha256": "33d4a3450fcc62cf2c1ec579b2b1753ae26f2a78524a140eb387a3bb4a4cfdd3",
+      "alternatives": []
+    },
+    {
+      "class": "bms/megatactics/TacticsState",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\mega_missed_swipes_20261103\\TacticsState.java",
+      "sha256": "d9948a74383a54da7e8dc08d5eba70248f2145ac8be753176fda147ec312b747",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\mega_missed_swipes_20261103\\BMSMegaWardenTactics-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

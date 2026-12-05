@@ -1,0 +1,9 @@
+enabled: true
+missed_swipes: 3
+group_no_damage_seconds: 8
+adaptive_cooldown_seconds: 12
+maximum_target_distance: 48
+leap_interval_seconds: 14
+leap_windup_ticks: 6
+leap_duration_ticks: 24
+leap_height: 4
